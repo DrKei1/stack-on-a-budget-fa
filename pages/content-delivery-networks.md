@@ -4,17 +4,11 @@
 
 # شبکه توزیع محتوا (CDN)
 
-<!-- TOC depthFrom:2 -->
-
-- [Cloudflare](#cloudflare)
-
-<!-- /TOC -->
-
 ## Cloudflare
 
 [قیمت‌گذاری](https://www.cloudflare.com/plans/)
 
-* **پلن رایگان**: unlimited websites, free global CDN, free DNS management, shared SSL certificate, 3 page rules/website, basic DDoS protection
-* **مزایا**: very fast and reliable free CDN, fast DNS propagation, supports CNAME flattening, compatible with HTTP/2, SPDY, WebSockets and IPv6, offers shared SSL (between User and Cloudflare servers), a lot of services are provided (page rules, script injection, image optimization, statistics, etc)
+- **پلن رایگان:** وب‌سایت نامحدود، CDN جهانی، مدیریت DNS، گواهی SSL اشتراکی، سه قانون صفحه برای هر سایت و محافظت پایه در برابر DDoS.
+- **مزایا:** CDN سریع و قابل‌اعتماد، انتشار سریع DNS، پشتیبانی از CNAME Flattening، HTTP/2، SPDY، WebSockets و IPv6؛ گواهی SSL اشتراکی میان کاربر و سرورهای Cloudflare، قوانین صفحه، تزریق اسکریپت، بهینه‌سازی تصاویر و آمار.
 
 </div>

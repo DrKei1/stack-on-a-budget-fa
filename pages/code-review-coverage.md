@@ -4,25 +4,19 @@
 
 # بازبینی و پوشش کد
 
-<!-- TOC depthFrom:2 -->
-
-- [Codecov](#codecov)
-- [Coveralls](#coveralls)
-
-<!-- /TOC -->
-
 ## Codecov
 
-[Home page](https://codecov.io)
-* **پلن رایگان**: Unlimited public repositories and 1 private repository, unlimited team members.
-* **مزایا**: Free code coverage tracking, pull-request comments, and github integration through browser extensions.
+[وب‌سایت](https://codecov.io)
+
+- **پلن رایگان:** مخازن عمومی نامحدود، یک مخزن خصوصی و اعضای تیم نامحدود.
+- **مزایا:** پایش رایگان پوشش کد، درج نظر در درخواست‌های ادغام و اتصال به GitHub از طریق افزونه مرورگر.
 
 ## Coveralls
 
 [قیمت‌گذاری](https://coveralls.io/pricing)
- 
-* **پلن رایگان**: Unlimited public repositories.
-* **مزایا**: Free test-suite code coverage tracking, pull-request annotation, and repo badges.
-* **محدودیت‌ها**: free tier does not support private repositories.
+
+- **پلن رایگان:** مخازن عمومی نامحدود.
+- **مزایا:** پایش پوشش تست، درج توضیحات در درخواست ادغام و نشان وضعیت مخزن.
+- **محدودیت‌ها:** مخازن خصوصی در پلن رایگان پشتیبانی نمی‌شوند.
 
 </div>

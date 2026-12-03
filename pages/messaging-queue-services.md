@@ -4,26 +4,19 @@
 
 # صف پیام
 
-<!-- TOC depthFrom:2 -->
-
-- [CloudAMQP](#cloudamqp)
-- [Google Cloud Pub/Sub](#google-cloud-pubsub)
-
-<!-- /TOC -->
-
 ## CloudAMQP
 
 [قیمت‌گذاری](https://www.cloudamqp.com/plans.html)
 
-* **پلن رایگان**: 1M messages/month, 100 queues, up to 20 concurrent connections, 10k queued messages
-* **مزایا**: offers replication, monitoring, administration interface; supports following hosting providers: AWS, Azure, Google, Digital Ocean
-* **محدودیت‌ها**: Allows maximum idle queue time of 28 days (can be removed by removing the default policy)
+- **پلن رایگان:** یک میلیون پیام در ماه، ۱۰۰ صف، حداکثر ۲۰ اتصال هم‌زمان و ۱۰ هزار پیام در صف.
+- **مزایا:** تکثیر داده، پایش و رابط مدیریت؛ پشتیبانی از AWS، Azure، Google و DigitalOcean.
+- **محدودیت‌ها:** حداکثر زمان بیکاری صف ۲۸ روز است؛ با حذف سیاست پیش‌فرض می‌توان این محدودیت را برداشت.
 
 ## Google Cloud Pub/Sub
 
 [قیمت‌گذاری](https://cloud.google.com/pubsub/pricing)
 
-* **پلن رایگان**: Free first 10GB
-* **مزایا**: Replication, 10k messages per second, by default, millions per second and beyond, upon request. Integration with Google Cloud Dataflow for analytics.
+- **پلن رایگان:** ۱۰ گیگابایت نخست رایگان.
+- **مزایا:** تکثیر داده، ظرفیت پیش‌فرض ۱۰ هزار پیام در ثانیه و امکان افزایش به میلیون‌ها پیام در ثانیه با درخواست؛ اتصال به Google Cloud Dataflow برای تحلیل.
 
 </div>
