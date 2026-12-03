@@ -1,4 +1,8 @@
-# Application performance monitoring
+<div dir="rtl">
+
+[بازگشت به فهرست](../README.md#directory)
+
+# پایش عملکرد برنامه
 
 <!-- TOC depthFrom:2 -->
 
@@ -12,39 +16,41 @@
 
 ## Datadog
 
-[Pricing page](https://www.datadoghq.com/pricing/)
+[قیمت‌گذاری](https://www.datadoghq.com/pricing/)
 
-* *Free tier*: Monitoring of 5 hosts with 1 day metric rentention.
-* *Pros*: Offer dashboards and integrations with hundreds of apps and services.
+* **پلن رایگان**: Monitoring of 5 hosts with 1 day metric rentention.
+* **مزایا**: Offer dashboards and integrations with hundreds of apps and services.
 
 ## Elastic APM
 
-[Pricing page](https://www.elastic.co/apm)
+[قیمت‌گذاری](https://www.elastic.co/apm)
 
-* *Free tier*: unlimited applications, 500K transactions/month, 24 hour data retention on metrics and errors, unlimited users.
-* *Pros*: Monitor front-end and back-end JavaScript applications and most common frameworks: React, Angular 1 and 2 and Node.js. Also supports Django and Flask.
+* **پلن رایگان**: unlimited applications, 500K transactions/month, 24 hour data retention on metrics and errors, unlimited users.
+* **مزایا**: Monitor front-end and back-end JavaScript applications and most common frameworks: React, Angular 1 and 2 and Node.js. Also supports Django and Flask.
 *Formerly Opbeat, acquired by Elastic*
 
 ## Lightstep
 
-[Pricing page](https://lightstep.com/pricing)
+[قیمت‌گذاری](https://lightstep.com/pricing)
 
-* *Free tier*: explore all features, 28 day data retention, 4MB/minute trace data, 7500 monthly active time series, unlimited users.
-* *Pros*: Unlimited infrastructure, application, runtime, cloud, third-party metrics ingestion.  Built-in integrations, dashboards, change intelligence, alerting, and real-time querying.
+* **پلن رایگان**: explore all features, 28 day data retention, 4MB/minute trace data, 7500 monthly active time series, unlimited users.
+* **مزایا**: Unlimited infrastructure, application, runtime, cloud, third-party metrics ingestion.  Built-in integrations, dashboards, change intelligence, alerting, and real-time querying.
 
 ## New Relic
 
-[Pricing page](https://newrelic.com/pricing)
+[قیمت‌گذاری](https://newrelic.com/pricing)
 
-* *Free tier*: 100 GB/month, 1 free full access user, unlimited free basic users.
-* *Pros*: Collect all your telemetry data in one place to deliver full-stack observability and power AI-driven insights so you can confidently improve service reliability and accelerate time to market. Supports most popular back-end, front-end, infrastructure, and cloud frameworks and services.
-* *Exceeding the free tier*: After exceeding the 100 GB/month you will see a paywall asking you to add a credit card. Data collection will continue and access to key pages to lower data ingest will still be available.
+* **پلن رایگان**: 100 GB/month, 1 free full access user, unlimited free basic users.
+* **مزایا**: Collect all your telemetry data in one place to deliver full-stack observability and power AI-driven insights so you can confidently improve service reliability and accelerate time to market. Supports most popular back-end, front-end, infrastructure, and cloud frameworks and services.
+* **پس از عبور از سهمیه رایگان**: After exceeding the 100 GB/month you will see a paywall asking you to add a credit card. Data collection will continue and access to key pages to lower data ingest will still be available.
 
 ## Sentry
 
-[Pricing page](https://sentry.io/pricing/)
+[قیمت‌گذاری](https://sentry.io/pricing/)
 
-* *Free tier*: 10,000 transactions/month, 30-day data retention.
-* *Pros*: Sentry is [BSD-licensed open source](https://github.com/getsentry/sentry) and also comes with free tier for error monitoring and session replays.
-* *Exceeding the free tier*: After exceeding 10,000 transactions/month, no new transactions will be ingested. The account remains free and existing performance data within the retention period is still available.
-* *Limitations*: Limit 1 user
+* **پلن رایگان**: 10,000 transactions/month, 30-day data retention.
+* **مزایا**: Sentry is [BSD-licensed open source](https://github.com/getsentry/sentry) and also comes with free tier for error monitoring and session replays.
+* **پس از عبور از سهمیه رایگان**: After exceeding 10,000 transactions/month, no new transactions will be ingested. The account remains free and existing performance data within the retention period is still available.
+* **محدودیت‌ها**: Limit 1 user
+
+</div>

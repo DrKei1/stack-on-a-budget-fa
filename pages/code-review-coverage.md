@@ -1,4 +1,8 @@
-# Code Review & Coverage
+<div dir="rtl">
+
+[بازگشت به فهرست](../README.md#directory)
+
+# بازبینی و پوشش کد
 
 <!-- TOC depthFrom:2 -->
 
@@ -10,13 +14,15 @@
 ## Codecov
 
 [Home page](https://codecov.io)
-* *Free tier*: Unlimited public repositories and 1 private repository, unlimited team members.
-* *Pros*: Free code coverage tracking, pull-request comments, and github integration through browser extensions.
+* **پلن رایگان**: Unlimited public repositories and 1 private repository, unlimited team members.
+* **مزایا**: Free code coverage tracking, pull-request comments, and github integration through browser extensions.
 
 ## Coveralls
 
-[Pricing page](https://coveralls.io/pricing)
+[قیمت‌گذاری](https://coveralls.io/pricing)
  
-* *Free tier*: Unlimited public repositories.
-* *Pros*: Free test-suite code coverage tracking, pull-request annotation, and repo badges.
-* *Limitations*: free tier does not support private repositories.
+* **پلن رایگان**: Unlimited public repositories.
+* **مزایا**: Free test-suite code coverage tracking, pull-request annotation, and repo badges.
+* **محدودیت‌ها**: free tier does not support private repositories.
+
+</div>
