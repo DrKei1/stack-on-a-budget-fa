@@ -1,35 +1,44 @@
-# Stack on a budget (Free Tier Driven Development FTDD)
+<div align="center" dir="rtl">
 
-<div style="display:flex;">
-    <div><h4 align="center"><a href="https://mockoon.com"><img src="https://mockoon.com/images/logo-text-sticker.svg?" width="250" alt="Mockoon logo"></a><br>Stack On A Budget is sponsored by Mockoon, the best solution to <a href="https://mockoon.com">create mock APIs</a>.</h4></div>
+# 🚀 استک با بودجه محدود | Stack on a Budget FA
+
+**با هزینه کمتر، بیشتر بسازید!**
+
+مرجع فارسی سرویس‌های رایگان و اقتصادی برای توسعه‌دهندگان
+
+[![GitHub Stars](https://img.shields.io/github/stars/DrKei1/stack-on-a-budget-fa?style=flat-square)](https://github.com/DrKei1/stack-on-a-budget-fa/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE.md)
+
+[پروژه اصلی](https://github.com/255kb/stack-on-a-budget) · [راهنمای مشارکت](CONTRIBUTING.md)
+
 </div>
 
-# What is it?
+<div dir="rtl">
 
-This repository offers a collection of services with great free tiers for developers on a budget. Because not everyone has 20$ per month to spend on app or database hosting for every single side-project.
+## درباره پروژه
 
-Nowadays, a lot of services are offering really good free tier more than enough for testing small apps and even put them in production. They are just waiting to be used by you.
+این مجموعه سرویس‌هایی با پلن رایگان کاربردی را معرفی می‌کند تا برای هر پروژه جانبی مجبور نباشید ماهانه ۲۰ دلار برای میزبانی برنامه یا پایگاه داده بپردازید. بسیاری از این سرویس‌ها برای آزمایش و حتی انتشار پروژه‌های کوچک مناسب‌اند.
 
-# Contribution
+> **نکته:** سهمیه‌ها و شرایط ثبت‌نام ممکن است تغییر کنند. پیش از استفاده، صفحه رسمی قیمت‌گذاری، نیاز به کارت بانکی و محدودیت‌های منطقه‌ای را بررسی کنید.
 
-Feel free to contribute to existing services or add new ones. Please follow the guidelines when submitting, you can find them in [CONTRIBUTING.md](CONTRIBUTING.md), and especially the rules about how to select a service and describe it (free tier, limitations...).
+## 🤝 مشارکت
 
-The goal is to have enough details about each free tier so developers can choose whether or not the service suits their needs just by reading the description.
+برای معرفی سرویس جدید یا اصلاح اطلاعات، از طریق Pull Request اقدام کنید و [راهنمای مشارکت](CONTRIBUTING.md) را بخوانید. هدف این است که توضیحات هر سرویس برای تصمیم‌گیری کافی باشد.
 
-# Table of Contents
+## 📚 فهرست سرویس‌ها
 
-- [**Activity feeds**](pages/activity-feeds.md)
-    - [PubNub](pages/activity-feeds.md/#pubnub)
+- [**فید فعالیت و پیام‌رسانی**](pages/activity-feeds.md)
+    - [PubNub](pages/activity-feeds.md#pubnub)
     - [Pusher](pages/activity-feeds.md#pusher)
     - [Stream](pages/activity-feeds.md#stream)
-- [**Alerting and Paging**](pages/alerting-and-paging.md)
-    - [PagerDuty](pages/alerting-and-paging.md/#pagerduty)
-    - [OpsGenie](pages/alerting-and-paging.md/#opsgenie)
-- [**API management**](pages/api-management.md)
-    - [Echolon](pages/api-management.md/#echolon)
+- [**هشدار و مدیریت رخداد**](pages/alerting-and-paging.md)
+    - [PagerDuty](pages/alerting-and-paging.md#pagerduty)
+    - [OpsGenie](pages/alerting-and-paging.md#opsgenie)
+- [**مدیریت API**](pages/api-management.md)
+    - [Echolon](pages/api-management.md#echolon)
     - [Scalekit](pages/api-management.md#scalekit)
-    - [Zuplo](pages/api-management.md/#zuplo)
-- [**App hosting**](pages/app-hosting.md)
+    - [Zuplo](pages/api-management.md#zuplo)
+- [**میزبانی برنامه**](pages/app-hosting.md)
     - [Alwaysdata](pages/app-hosting.md#alwaysdata)
     - [AWS EC2](pages/app-hosting.md#aws-ec2)
     - [Azure App Service](pages/app-hosting.md#azure-app-service)
@@ -48,18 +57,18 @@ The goal is to have enough details about each free tier so developers can choose
     - [Render](pages/app-hosting.md#render)
     - [The Vibe Hosting](pages/app-hosting.md#the-vibe-hosting)
     - [Vercel](pages/app-hosting.md#vercel)
-- [**Application performance monitoring**](pages/application-performance-monitoring.md)
+- [**پایش عملکرد برنامه**](pages/application-performance-monitoring.md)
     - [Datadog](pages/application-performance-monitoring.md#datadog)
     - [Elastic APM](pages/application-performance-monitoring.md#elastic-apm)
     - [Lightstep](pages/application-performance-monitoring.md#lightstep)
     - [New Relic](pages/application-performance-monitoring.md#new-relic)
     - [Sentry](pages/application-performance-monitoring.md#sentry)
-- [**App Testing**](pages/app-testing.md)
+- [**آزمایش برنامه**](pages/app-testing.md)
     - [Applitools](pages/app-testing.md#applitools)
-    - [LambdaTest](pages/app-testing.md#LambdaTest)
+    - [LambdaTest](pages/app-testing.md#lambdatest)
     - [Sauce Labs](pages/app-testing.md#sauce-labs)
     - [TestingBot](pages/app-testing.md#testingbot)
-- [**Code collaboration tools**](pages/code-collaboration-tools.md)
+- [**همکاری روی کد**](pages/code-collaboration-tools.md)
     - [Bitbucket](pages/code-collaboration-tools.md#bitbucket)
     - [Cloud9](pages/code-collaboration-tools.md#cloud9)
     - [Codeanywhere](pages/code-collaboration-tools.md#codeanywhere)
@@ -67,10 +76,10 @@ The goal is to have enough details about each free tier so developers can choose
     - [GitHub](pages/code-collaboration-tools.md#github)
     - [GitLab](pages/code-collaboration-tools.md#gitlab)
     - [Launchpad](pages/code-collaboration-tools.md#launchpad)
-- [**Code Review & Coverage**](pages/code-review-coverage.md)
+- [**بازبینی و پوشش کد**](pages/code-review-coverage.md)
     - [Codecov](pages/code-review-coverage.md#codecov)
     - [Coveralls](pages/code-review-coverage.md#coveralls)
-- [**Content as a service**](pages/content-as-a-service.md)
+- [**محتوا به‌عنوان سرویس**](pages/content-as-a-service.md)
     - [Contentful](pages/content-as-a-service.md#contentful)    
     - [Dummy Image](pages/content-as-a-service.md#dummy-image)
     - [FakeJSON](pages/content-as-a-service.md#fakejson)
@@ -82,9 +91,9 @@ The goal is to have enough details about each free tier so developers can choose
     - [Sanity](pages/content-as-a-service.md#sanity)
     - [Storyblok](pages/content-as-a-service.md#storyblok)
     - [Supportivekoala](pages/content-as-a-service.md#supportivekoala)
-- [**Content Delivery Networks**](pages/content-delivery-networks.md)
+- [**شبکه توزیع محتوا (CDN)**](pages/content-delivery-networks.md)
     - [Cloudflare](pages/content-delivery-networks.md#cloudflare)
-- [**Continuous integration/delivery**](pages/continuous-integration-delivery.md)
+- [**یکپارچه‌سازی و تحویل مداوم (CI/CD)**](pages/continuous-integration-delivery.md)
     - [AppVeyor](pages/continuous-integration-delivery.md#appveyor)
     - [Bitbucket Pipelines](pages/continuous-integration-delivery.md#bitbucket-pipelines)
     - [Bitrise](pages/continuous-integration-delivery.md#bitrise)
@@ -98,7 +107,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [TeamCity](pages/continuous-integration-delivery.md#teamcity)
     - [Travis CI (Org)](pages/continuous-integration-delivery.md#travis-ci-org)
     - [Visual Studio Team Services](pages/continuous-integration-delivery.md#visual-studio-team-services)
-- [**Database hosting**](pages/database-hosting.md)
+- [**میزبانی پایگاه داده**](pages/database-hosting.md)
     - [Aiven MySQL/PostgreSQL/Redis](pages/database-hosting.md#aiven)
     - [AWS DynamoDB](pages/database-hosting.md#aws-dynamodb)
     - [Cloud AMQP](pages/database-hosting.md#cloud-amqp)
@@ -122,21 +131,21 @@ The goal is to have enough details about each free tier so developers can choose
     - [Redis Cloud](pages/database-hosting.md#redis-cloud)
     - [Supabase Postgres](pages/database-hosting.md#supabase-postgres)
     - [Ulabase](pages/database-hosting.md#ulabase)
-- [**Database management**](pages/database-management.md)
+- [**مدیریت پایگاه داده**](pages/database-management.md)
     - [KS DB Merge Tools](pages/database-management.md#ks-db-merge-tools)
     - [Redsmin](pages/database-management.md#redsmin)
-- [**Database modeling**](pages/database-modeling.md)
+- [**مدل‌سازی پایگاه داده**](pages/database-modeling.md)
     - [ERD Lab](pages/database-modeling.md#erdlab)
-- [**Data mining**](pages/data-mining.md)
+- [**داده‌کاوی**](pages/data-mining.md)
     - [Count](pages/data-mining.md#count)
     - [Metabase](pages/data-mining.md#metabase)
-- [**Dependency management**](pages/dependency-management.md)
+- [**مدیریت وابستگی‌ها**](pages/dependency-management.md)
     - [Dependabot](pages/dependency-management.md#dependabot)
-- [**DNS hosting**](pages/dns-hosting.md)
+- [**میزبانی DNS**](pages/dns-hosting.md)
     - [Linkora](pages/dns-hosting.md#linkora)
     - [LuaDNS](pages/dns-hosting.md#luadns)
     - [prod.page](pages/dns-hosting.md#prodpage)
-- [**Emailing**](pages/emailing.md)
+- [**ارسال ایمیل**](pages/emailing.md)
     - [AliasMail](pages/emailing.md#aliasmail)
     - [Elastic Email](pages/emailing.md#elastic-email)
     - [Emaillabs](pages/emailing.md#emaillabs)
@@ -149,7 +158,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [SendGrid](pages/emailing.md#sendgrid)
     - [SparkPost](pages/emailing.md#sparkpost)
     - [TurboSMTP](pages/emailing.md#serversmtp)
-- [**Error Reporting**](pages/error-reporting.md)
+- [**گزارش خطا**](pages/error-reporting.md)
     - [Bugsnag](pages/error-reporting.md#bugsnag)
     - [LogBrew](pages/error-reporting.md#logbrew)
     - [LogRocket](pages/error-reporting.md#logrocket)
@@ -157,12 +166,12 @@ The goal is to have enough details about each free tier so developers can choose
     - [Rollbar](pages/error-reporting.md#rollbar)
     - [Sentry](pages/error-reporting.md#sentry)
     - [Telemetry Tracker](pages/error-reporting.md#telemetry-tracker)
-- [**File transformation**](pages/file-transformation.md)
+- [**تبدیل فایل**](pages/file-transformation.md)
     - [Cloudinary](pages/file-transformation.md#cloudinary)
     - [CurlShot](pages/file-transformation.md#curlshot)
     - [Filestack](pages/file-transformation.md#filestack)
     - [PDFSpark](pages/file-transformation.md#pdfspark)
-- [**Logging**](pages/logging.md)
+- [**مدیریت لاگ**](pages/logging.md)
     - [Application Insights](pages/logging.md#application-insights)
     - [Bugfender](pages/logging.md#bugfender)
     - [HyperDX](pages/logging.md#hyperdx)
@@ -173,10 +182,10 @@ The goal is to have enough details about each free tier so developers can choose
     - [New Relic](pages/logging.md#new-relic)
     - [Splunk](pages/logging.md#splunk)
     - [Sumologic](pages/logging.md#sumologic)
-- [**Messaging queue services**](pages/messaging-queue-services.md)
+- [**صف پیام**](pages/messaging-queue-services.md)
     - [CloudAMQP](pages/messaging-queue-services.md#cloudamqp)
     - [Google Cloud Pub/Sub](pages/messaging-queue-services.md#google-cloud-pubsub)
-- [**Misc**](pages/misc.md)
+- [**سایر ابزارها**](pages/misc.md)
     - [APIVerve](pages/misc.md#apiverve)
     - [Argonaut](pages/misc.md#argonaut)
     - [Equibles](pages/misc.md#equibles)
@@ -195,7 +204,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [QRMint](pages/misc.md#qrmint)
     - [Svix](pages/misc.md#svix)
     - [Taskade](pages/misc.md#taskade)
-- [**Mobile analytics**](pages/mobile-analytics.md)
+- [**تحلیل اپلیکیشن موبایل**](pages/mobile-analytics.md)
     - [Amazon Mobile Analytics](pages/mobile-analytics.md#amazon-mobile-analytics)
     - [Countly Analytics](pages/mobile-analytics.md#countly-analytics)
     - [Firebase Analytics](pages/mobile-analytics.md#firebase-analytics)
@@ -204,7 +213,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Mixpanel](pages/mobile-analytics.md#mixpanel)
     - [Segment](pages/mobile-analytics.md#segment)
     - [Visual Studio Mobile Center](pages/mobile-analytics.md#visual-studio-mobile-center)
-- [**Monitoring**](pages/monitoring.md)
+- [**پایش سرویس‌ها**](pages/monitoring.md)
     - [12happy](pages/monitoring.md#12happy)
     - [DMARCmetric](pages/monitoring.md#dmarcmetric)
     - [Google Stackdriver](pages/monitoring.md#google-stackdriver)
@@ -223,25 +232,25 @@ The goal is to have enough details about each free tier so developers can choose
     - [Uptime Robot](pages/monitoring.md#uptime-robot)
     - [Waitcher](pages/monitoring.md#waitcher)
     - [ZoneBI](pages/monitoring.md#zonebi)
-- [**Push notifications**](pages/push-notifications.md)
+- [**اعلان پوش**](pages/push-notifications.md)
     - [Azure Notification Hubs](pages/push-notifications.md#azure-notification-hubs)
     - [Batch](pages/push-notifications.md#batch)
     - [Firebase Push](pages/push-notifications.md#firebase-push)
     - [Ionic Push](pages/push-notifications.md#ionic-push)
     - [onesignal](pages/push-notifications.md#onesignal)
-- [**Scheduling & Booking**](pages/scheduling.md)
+- [**زمان‌بندی و رزرو**](pages/scheduling.md)
     - [Cronofy](pages/scheduling.md#cronofy)
-- [**Searching**](pages/searching.md)
+- [**جست‌وجو**](pages/searching.md)
     - [Algolia](pages/searching.md#algolia)
-- [**Security**](pages/security.md)
+- [**امنیت**](pages/security.md)
     - [IPASIS](pages/security.md#ipasis)
     - [Snyk](pages/security.md#snyk)
     - [Vetto](pages/security.md#vetto)
-- [**Serverless app hosting**](pages/serverless-app-hosting.md)
+- [**میزبانی بدون سرور**](pages/serverless-app-hosting.md)
     - [Catalyst AppSail](pages/serverless-app-hosting.md#catalyst-appsail)  
     - [AWS Lambda](pages/serverless-app-hosting.md#aws-lambda)
     - [Google Cloud Functions](pages/serverless-app-hosting.md#google-cloud-functions)
-- [**Static app hosting**](pages/static-app-hosting.md)
+- [**میزبانی سایت ایستا**](pages/static-app-hosting.md)
     - [AWS S3](pages/static-app-hosting.md#aws-s3)
     - [Birta](pages/static-app-hosting.md#birta)
     - [BrewPage](pages/static-app-hosting.md#brewpage)
@@ -260,7 +269,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Shipvela](pages/static-app-hosting.md#shipvela)
     - [Surge](pages/static-app-hosting.md#surge)
     - [Vercel](pages/static-app-hosting.md#vercel)
-- [**User authentication**](pages/user-authentication.md)
+- [**احراز هویت کاربران**](pages/user-authentication.md)
     - [Aserto](pages/user-authentication.md#aserto)
     - [Auth0](pages/user-authentication.md#auth0)
     - [AWS Cognito](pages/user-authentication.md#aws-cognito)
@@ -273,7 +282,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Ory](pages/user-authentication.md#ory)
     - [SuperTokens](pages/user-authentication.md#supertokens)
     - [Visual Studio Mobile Center](pages/user-authentication.md#visual-studio-mobile-center)
-- [**Web Scraping**](pages/web-scraping.md)
+- [**استخراج داده از وب**](pages/web-scraping.md)
     - [Apify](pages/web-scraping.md#apify)
     - [Crawlbase](pages/web-scraping.md#crawlbase)
     - [LurkAPI](pages/web-scraping.md#lurkapi)
@@ -284,7 +293,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Social Fetch](pages/web-scraping.md#social-fetch)
     - [SocialScrape](pages/web-scraping.md#socialscrape)
     - [PhantomJsCloud](pages/web-scraping.md#phantomjscloud)
-- [**Website audit**](pages/website-audit.md)
+- [**ارزیابی وب‌سایت**](pages/website-audit.md)
     - [Checkbot](pages/website-audit.md#checkbot)
     - [CiteReady](pages/website-audit.md#citeready)
     - [Growth Radar](pages/website-audit.md#growth-radar)
@@ -293,3 +302,10 @@ The goal is to have enough details about each free tier so developers can choose
     - [Vaneform](pages/website-audit.md#vaneform)
     - [VibeShield](pages/website-audit.md#vibeshield)
 
+
+
+## سپاسگزاری
+
+این پروژه نسخه فارسی [Stack on a Budget](https://github.com/255kb/stack-on-a-budget) است. از نویسندگان و مشارکت‌کنندگان پروژه اصلی سپاسگزاریم. حامی پروژه اصلی [Mockoon](https://mockoon.com)، ابزار ساخت API آزمایشی، است.
+
+</div>
