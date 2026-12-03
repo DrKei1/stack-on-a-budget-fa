@@ -27,14 +27,29 @@
 
 دسته مورد نظر خود را انتخاب کنید؛ تمام سرویس‌ها مستقیماً در همین صفحه قابل مرور هستند؛ برای مشاهده سهمیه‌ها و جزئیات روی نام سرویس کلیک کنید.
 
-| حوزه | دسترسی سریع به دسته‌ها |
-| --- | --- |
-| **☁️ زیرساخت و میزبانی** | [☁️ میزبانی برنامه](#category-app-hosting) · [⚡ میزبانی بدون سرور](#category-serverless-app-hosting) · [🖥️ میزبانی سایت ایستا](#category-static-app-hosting) · [🌐 شبکه توزیع محتوا (CDN)](#category-content-delivery-networks) · [🌍 میزبانی DNS](#category-dns-hosting) |
-| **💾 داده و API** | [🗄️ میزبانی پایگاه داده](#category-database-hosting) · [🛠️ مدیریت پایگاه داده](#category-database-management) · [📐 مدل‌سازی پایگاه داده](#category-database-modeling) · [📊 داده‌کاوی](#category-data-mining) · [🔌 مدیریت API](#category-api-management) · [📨 صف پیام](#category-messaging-queue-services) · [🔎 جست‌وجو](#category-searching) · [🕸️ استخراج داده از وب](#category-web-scraping) |
-| **💻 توسعه و انتشار** | [👥 همکاری روی کد](#category-code-collaboration-tools) · [🔍 بازبینی و پوشش کد](#category-code-review-coverage) · [⚙️ یکپارچه‌سازی و تحویل مداوم (CI/CD)](#category-continuous-integration-delivery) · [🧪 آزمایش برنامه](#category-app-testing) · [📦 مدیریت وابستگی‌ها](#category-dependency-management) |
-| **📣 ارتباطات و محتوا** | [💬 فید فعالیت و پیام‌رسانی](#category-activity-feeds) · [📝 محتوا به‌عنوان سرویس](#category-content-as-a-service) · [✉️ ارسال ایمیل](#category-emailing) · [🖼️ تبدیل فایل](#category-file-transformation) · [🔔 اعلان پوش](#category-push-notifications) · [📅 زمان‌بندی و رزرو](#category-scheduling) |
-| **🛡️ امنیت و پایش** | [🛡️ امنیت](#category-security) · [🔑 احراز هویت کاربران](#category-user-authentication) · [🚨 هشدار و مدیریت رخداد](#category-alerting-and-paging) · [📈 پایش عملکرد برنامه](#category-application-performance-monitoring) · [🐞 گزارش خطا](#category-error-reporting) · [📋 مدیریت لاگ](#category-logging) · [🩺 پایش سرویس‌ها](#category-monitoring) · [📱 تحلیل اپلیکیشن موبایل](#category-mobile-analytics) · [🎯 ارزیابی وب‌سایت](#category-website-audit) |
-| **🧰 ابزارهای متنوع** | [🧰 سایر ابزارها](#category-misc) |
+**☁️ زیرساخت و میزبانی**
+
+[میزبانی برنامه](#category-app-hosting) · [میزبانی بدون سرور](#category-serverless-app-hosting) · [میزبانی سایت ایستا](#category-static-app-hosting) · [شبکه توزیع محتوا (CDN)](#category-content-delivery-networks) · [میزبانی DNS](#category-dns-hosting)
+
+**💾 داده و API**
+
+[میزبانی پایگاه داده](#category-database-hosting) · [مدیریت پایگاه داده](#category-database-management) · [مدل‌سازی پایگاه داده](#category-database-modeling) · [داده‌کاوی](#category-data-mining) · [مدیریت API](#category-api-management) · [صف پیام](#category-messaging-queue-services) · [جست‌وجو](#category-searching) · [استخراج داده از وب](#category-web-scraping)
+
+**💻 توسعه و انتشار**
+
+[همکاری روی کد](#category-code-collaboration-tools) · [بازبینی و پوشش کد](#category-code-review-coverage) · [یکپارچه‌سازی و تحویل مداوم (CI/CD)](#category-continuous-integration-delivery) · [آزمایش برنامه](#category-app-testing) · [مدیریت وابستگی‌ها](#category-dependency-management)
+
+**📣 ارتباطات و محتوا**
+
+[فید فعالیت و پیام‌رسانی](#category-activity-feeds) · [محتوا به‌عنوان سرویس](#category-content-as-a-service) · [ارسال ایمیل](#category-emailing) · [تبدیل فایل](#category-file-transformation) · [اعلان پوش](#category-push-notifications) · [زمان‌بندی و رزرو](#category-scheduling)
+
+**🛡️ امنیت و پایش**
+
+[امنیت](#category-security) · [احراز هویت کاربران](#category-user-authentication) · [هشدار و مدیریت رخداد](#category-alerting-and-paging) · [پایش عملکرد برنامه](#category-application-performance-monitoring) · [گزارش خطا](#category-error-reporting) · [مدیریت لاگ](#category-logging) · [پایش سرویس‌ها](#category-monitoring) · [تحلیل اپلیکیشن موبایل](#category-mobile-analytics) · [ارزیابی وب‌سایت](#category-website-audit)
+
+**🧰 ابزارهای متنوع**
+
+[سایر ابزارها](#category-misc)
 
 > **پیش از انتخاب:** سهمیه‌ها و شرایط ثبت‌نام ممکن است تغییر کنند. قیمت رسمی، نیاز به کارت بانکی و محدودیت‌های منطقه‌ای را بررسی کنید. تعداد معرفی‌ها شامل سرویس‌هایی است که در چند دسته حضور دارند.
 
@@ -48,9 +63,7 @@
 
 اجرای بک‌اند، برنامه‌های وب و ماشین‌های مجازی.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/app-hosting.md) · 18 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/app-hosting.md) · 18 سرویس
 
 - [Alwaysdata](pages/app-hosting.md#alwaysdata)
 - [AWS EC2](pages/app-hosting.md#aws-ec2)
@@ -72,7 +85,6 @@
 - [Vercel](pages/app-hosting.md#vercel)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-serverless-app-hosting"></a>
 
@@ -80,16 +92,13 @@
 
 اجرای توابع و بک‌اند بدون مدیریت مستقیم سرور.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/serverless-app-hosting.md) · 3 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/serverless-app-hosting.md) · 3 سرویس
 
 - [Catalyst AppSail](pages/serverless-app-hosting.md#catalyst-appsail)
 - [AWS Lambda](pages/serverless-app-hosting.md#aws-lambda)
 - [Google Cloud Functions](pages/serverless-app-hosting.md#google-cloud-functions)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-static-app-hosting"></a>
 
@@ -97,9 +106,7 @@
 
 انتشار سایت‌های ایستا و فرانت‌اند.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/static-app-hosting.md) · 18 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/static-app-hosting.md) · 18 سرویس
 
 - [AWS S3](pages/static-app-hosting.md#aws-s3)
 - [Birta](pages/static-app-hosting.md#birta)
@@ -121,7 +128,6 @@
 - [Vercel](pages/static-app-hosting.md#vercel)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-content-delivery-networks"></a>
 
@@ -129,14 +135,11 @@
 
 تحویل سریع محتوا از سرورهای توزیع‌شده.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/content-delivery-networks.md) · 1 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/content-delivery-networks.md) · 1 سرویس
 
 - [Cloudflare](pages/content-delivery-networks.md#cloudflare)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-dns-hosting"></a>
 
@@ -144,16 +147,13 @@
 
 مدیریت رکوردهای دامنه و DNS.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/dns-hosting.md) · 3 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/dns-hosting.md) · 3 سرویس
 
 - [Linkora](pages/dns-hosting.md#linkora)
 - [LuaDNS](pages/dns-hosting.md#luadns)
 - [prod.page](pages/dns-hosting.md#prodpage)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 ## 💾 داده و API
 
@@ -163,9 +163,7 @@
 
 پایگاه داده ابری رابطه‌ای و غیررابطه‌ای.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/database-hosting.md) · 23 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/database-hosting.md) · 23 سرویس
 
 - [Aiven MySQL/PostgreSQL/Redis](pages/database-hosting.md#aiven)
 - [AWS DynamoDB](pages/database-hosting.md#aws-dynamodb)
@@ -192,7 +190,6 @@
 - [Ulabase](pages/database-hosting.md#ulabase)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-database-management"></a>
 
@@ -200,15 +197,12 @@
 
 مدیریت، مقایسه و نگهداری پایگاه‌های داده.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/database-management.md) · 2 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/database-management.md) · 2 سرویس
 
 - [KS DB Merge Tools](pages/database-management.md#ks-db-merge-tools)
 - [Redsmin](pages/database-management.md#redsmin)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-database-modeling"></a>
 
@@ -216,14 +210,11 @@
 
 طراحی ساختار و روابط جداول پایگاه داده.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/database-modeling.md) · 1 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/database-modeling.md) · 1 سرویس
 
 - [ERD Lab](pages/database-modeling.md#erdlab)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-data-mining"></a>
 
@@ -231,15 +222,12 @@
 
 تحلیل داده و ساخت گزارش و داشبورد.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/data-mining.md) · 2 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/data-mining.md) · 2 سرویس
 
 - [Count](pages/data-mining.md#count)
 - [Metabase](pages/data-mining.md#metabase)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-api-management"></a>
 
@@ -247,16 +235,13 @@
 
 ساخت، آزمایش و مدیریت رابط‌های برنامه‌نویسی.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/api-management.md) · 3 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/api-management.md) · 3 سرویس
 
 - [Echolon](pages/api-management.md#echolon)
 - [Scalekit](pages/api-management.md#scalekit)
 - [Zuplo](pages/api-management.md#zuplo)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-messaging-queue-services"></a>
 
@@ -264,15 +249,12 @@
 
 ارتباط غیرهمزمان بین اجزای نرم‌افزار.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/messaging-queue-services.md) · 2 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/messaging-queue-services.md) · 2 سرویس
 
 - [CloudAMQP](pages/messaging-queue-services.md#cloudamqp)
 - [Google Cloud Pub/Sub](pages/messaging-queue-services.md#google-cloud-pubsub)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-searching"></a>
 
@@ -280,14 +262,11 @@
 
 افزودن جست‌وجوی سریع به برنامه.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/searching.md) · 1 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/searching.md) · 1 سرویس
 
 - [Algolia](pages/searching.md#algolia)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-web-scraping"></a>
 
@@ -295,9 +274,7 @@
 
 استخراج خودکار داده از صفحات وب.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/web-scraping.md) · 10 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/web-scraping.md) · 10 سرویس
 
 - [Apify](pages/web-scraping.md#apify)
 - [Crawlbase](pages/web-scraping.md#crawlbase)
@@ -311,7 +288,6 @@
 - [PhantomJsCloud](pages/web-scraping.md#phantomjscloud)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 ## 💻 توسعه و انتشار
 
@@ -321,9 +297,7 @@
 
 مخازن کد و محیط‌های همکاری تیمی.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/code-collaboration-tools.md) · 7 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/code-collaboration-tools.md) · 7 سرویس
 
 - [Bitbucket](pages/code-collaboration-tools.md#bitbucket)
 - [Cloud9](pages/code-collaboration-tools.md#cloud9)
@@ -334,7 +308,6 @@
 - [Launchpad](pages/code-collaboration-tools.md#launchpad)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-code-review-coverage"></a>
 
@@ -342,15 +315,12 @@
 
 بررسی کیفیت کد و میزان پوشش تست‌ها.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/code-review-coverage.md) · 2 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/code-review-coverage.md) · 2 سرویس
 
 - [Codecov](pages/code-review-coverage.md#codecov)
 - [Coveralls](pages/code-review-coverage.md#coveralls)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-continuous-integration-delivery"></a>
 
@@ -358,9 +328,7 @@
 
 خودکارسازی ساخت، تست و انتشار نرم‌افزار.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/continuous-integration-delivery.md) · 13 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/continuous-integration-delivery.md) · 13 سرویس
 
 - [AppVeyor](pages/continuous-integration-delivery.md#appveyor)
 - [Bitbucket Pipelines](pages/continuous-integration-delivery.md#bitbucket-pipelines)
@@ -377,7 +345,6 @@
 - [Visual Studio Team Services](pages/continuous-integration-delivery.md#visual-studio-team-services)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-app-testing"></a>
 
@@ -385,9 +352,7 @@
 
 آزمایش خودکار برنامه در مرورگرها و دستگاه‌های مختلف.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/app-testing.md) · 4 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/app-testing.md) · 4 سرویس
 
 - [Applitools](pages/app-testing.md#applitools)
 - [LambdaTest](pages/app-testing.md#lambdatest)
@@ -395,7 +360,6 @@
 - [TestingBot](pages/app-testing.md#testingbot)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-dependency-management"></a>
 
@@ -403,14 +367,11 @@
 
 به‌روزرسانی و مدیریت وابستگی‌های نرم‌افزار.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/dependency-management.md) · 1 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/dependency-management.md) · 1 سرویس
 
 - [Dependabot](pages/dependency-management.md#dependabot)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 ## 📣 ارتباطات و محتوا
 
@@ -420,16 +381,13 @@
 
 پیام‌رسانی زنده، چت و فید فعالیت کاربران.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/activity-feeds.md) · 3 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/activity-feeds.md) · 3 سرویس
 
 - [PubNub](pages/activity-feeds.md#pubnub)
 - [Pusher](pages/activity-feeds.md#pusher)
 - [Stream](pages/activity-feeds.md#stream)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-content-as-a-service"></a>
 
@@ -437,9 +395,7 @@
 
 مدیریت محتوا، تصاویر و داده‌های مورد نیاز برنامه.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/content-as-a-service.md) · 11 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/content-as-a-service.md) · 11 سرویس
 
 - [Contentful](pages/content-as-a-service.md#contentful)
 - [Dummy Image](pages/content-as-a-service.md#dummy-image)
@@ -454,7 +410,6 @@
 - [Supportivekoala](pages/content-as-a-service.md#supportivekoala)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-emailing"></a>
 
@@ -462,9 +417,7 @@
 
 ارسال، دریافت، اعتبارسنجی و آزمایش ایمیل.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/emailing.md) · 12 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/emailing.md) · 12 سرویس
 
 - [AliasMail](pages/emailing.md#aliasmail)
 - [Elastic Email](pages/emailing.md#elastic-email)
@@ -480,7 +433,6 @@
 - [TurboSMTP](pages/emailing.md#serversmtp)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-file-transformation"></a>
 
@@ -488,9 +440,7 @@
 
 پردازش تصاویر، PDF و سایر فایل‌ها.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/file-transformation.md) · 4 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/file-transformation.md) · 4 سرویس
 
 - [Cloudinary](pages/file-transformation.md#cloudinary)
 - [CurlShot](pages/file-transformation.md#curlshot)
@@ -498,7 +448,6 @@
 - [PDFSpark](pages/file-transformation.md#pdfspark)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-push-notifications"></a>
 
@@ -506,9 +455,7 @@
 
 ارسال اعلان به کاربران وب و موبایل.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/push-notifications.md) · 5 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/push-notifications.md) · 5 سرویس
 
 - [Azure Notification Hubs](pages/push-notifications.md#azure-notification-hubs)
 - [Batch](pages/push-notifications.md#batch)
@@ -517,7 +464,6 @@
 - [onesignal](pages/push-notifications.md#onesignal)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-scheduling"></a>
 
@@ -525,14 +471,11 @@
 
 مدیریت تقویم، نوبت‌دهی و رزرو.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/scheduling.md) · 1 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/scheduling.md) · 1 سرویس
 
 - [Cronofy](pages/scheduling.md#cronofy)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 ## 🛡️ امنیت و پایش
 
@@ -542,16 +485,13 @@
 
 شناسایی آسیب‌پذیری‌ها و محافظت از برنامه.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/security.md) · 3 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/security.md) · 3 سرویس
 
 - [IPASIS](pages/security.md#ipasis)
 - [Snyk](pages/security.md#snyk)
 - [Vetto](pages/security.md#vetto)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-user-authentication"></a>
 
@@ -559,9 +499,7 @@
 
 ورود، ثبت‌نام و مدیریت هویت کاربران.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/user-authentication.md) · 12 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/user-authentication.md) · 12 سرویس
 
 - [Aserto](pages/user-authentication.md#aserto)
 - [Auth0](pages/user-authentication.md#auth0)
@@ -577,7 +515,6 @@
 - [Visual Studio Mobile Center](pages/user-authentication.md#visual-studio-mobile-center)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-alerting-and-paging"></a>
 
@@ -585,15 +522,12 @@
 
 اطلاع‌رسانی فوری به تیم هنگام خرابی سرویس.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/alerting-and-paging.md) · 2 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/alerting-and-paging.md) · 2 سرویس
 
 - [PagerDuty](pages/alerting-and-paging.md#pagerduty)
 - [OpsGenie](pages/alerting-and-paging.md#opsgenie)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-application-performance-monitoring"></a>
 
@@ -601,9 +535,7 @@
 
 شناسایی کندی و گلوگاه‌های عملکرد برنامه.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/application-performance-monitoring.md) · 5 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/application-performance-monitoring.md) · 5 سرویس
 
 - [Datadog](pages/application-performance-monitoring.md#datadog)
 - [Elastic APM](pages/application-performance-monitoring.md#elastic-apm)
@@ -612,7 +544,6 @@
 - [Sentry](pages/application-performance-monitoring.md#sentry)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-error-reporting"></a>
 
@@ -620,9 +551,7 @@
 
 ثبت و بررسی خطاها و کرش‌های برنامه.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/error-reporting.md) · 7 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/error-reporting.md) · 7 سرویس
 
 - [Bugsnag](pages/error-reporting.md#bugsnag)
 - [LogBrew](pages/error-reporting.md#logbrew)
@@ -633,7 +562,6 @@
 - [Telemetry Tracker](pages/error-reporting.md#telemetry-tracker)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-logging"></a>
 
@@ -641,9 +569,7 @@
 
 جمع‌آوری، جست‌وجو و تحلیل گزارش‌های سیستمی.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/logging.md) · 10 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/logging.md) · 10 سرویس
 
 - [Application Insights](pages/logging.md#application-insights)
 - [Bugfender](pages/logging.md#bugfender)
@@ -657,7 +583,6 @@
 - [Sumologic](pages/logging.md#sumologic)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-monitoring"></a>
 
@@ -665,9 +590,7 @@
 
 بررسی دسترس‌پذیری، سلامت و زمان پاسخ سرویس.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/monitoring.md) · 18 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/monitoring.md) · 18 سرویس
 
 - [12happy](pages/monitoring.md#12happy)
 - [DMARCmetric](pages/monitoring.md#dmarcmetric)
@@ -689,7 +612,6 @@
 - [ZoneBI](pages/monitoring.md#zonebi)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-mobile-analytics"></a>
 
@@ -697,9 +619,7 @@
 
 تحلیل رفتار کاربران و عملکرد اپلیکیشن موبایل.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/mobile-analytics.md) · 8 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/mobile-analytics.md) · 8 سرویس
 
 - [Amazon Mobile Analytics](pages/mobile-analytics.md#amazon-mobile-analytics)
 - [Countly Analytics](pages/mobile-analytics.md#countly-analytics)
@@ -711,7 +631,6 @@
 - [Visual Studio Mobile Center](pages/mobile-analytics.md#visual-studio-mobile-center)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 <a name="category-website-audit"></a>
 
@@ -719,9 +638,7 @@
 
 بررسی کیفیت، سئو و سلامت وب‌سایت.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/website-audit.md) · 7 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/website-audit.md) · 7 سرویس
 
 - [Checkbot](pages/website-audit.md#checkbot)
 - [CiteReady](pages/website-audit.md#citeready)
@@ -732,7 +649,6 @@
 - [VibeShield](pages/website-audit.md#vibeshield)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 ## 🧰 ابزارهای متنوع
 
@@ -742,9 +658,7 @@
 
 APIهای عمومی و ابزارهای کاربردی متنوع.
 
-[**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/misc.md) · 18 سرویس
-
-**سرویس‌ها:**
+[جزئیات پلن‌ها](pages/misc.md) · 18 سرویس
 
 - [APIVerve](pages/misc.md#apiverve)
 - [Argonaut](pages/misc.md#argonaut)
@@ -766,7 +680,6 @@ APIهای عمومی و ابزارهای کاربردی متنوع.
 - [Taskade](pages/misc.md#taskade)
 
 
-[بازگشت به دسته‌بندی‌ها](#directory)
 
 
 ---
