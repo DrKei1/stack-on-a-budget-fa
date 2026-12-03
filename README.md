@@ -25,7 +25,7 @@
 
 ## 🧭 چه چیزی نیاز دارید؟
 
-دسته مورد نظر خود را انتخاب کنید؛ در هر بخش می‌توانید فهرست سرویس‌ها و جزئیات پلن رایگان را ببینید.
+دسته مورد نظر خود را انتخاب کنید؛ تمام سرویس‌ها مستقیماً در همین صفحه قابل مرور هستند؛ برای مشاهده سهمیه‌ها و جزئیات روی نام سرویس کلیک کنید.
 
 | حوزه | دسترسی سریع به دسته‌ها |
 | --- | --- |
@@ -50,8 +50,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/app-hosting.md) · 18 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Alwaysdata](pages/app-hosting.md#alwaysdata)
 - [AWS EC2](pages/app-hosting.md#aws-ec2)
@@ -72,7 +71,6 @@
 - [The Vibe Hosting](pages/app-hosting.md#the-vibe-hosting)
 - [Vercel](pages/app-hosting.md#vercel)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -84,14 +82,12 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/serverless-app-hosting.md) · 3 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Catalyst AppSail](pages/serverless-app-hosting.md#catalyst-appsail)
 - [AWS Lambda](pages/serverless-app-hosting.md#aws-lambda)
 - [Google Cloud Functions](pages/serverless-app-hosting.md#google-cloud-functions)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -103,8 +99,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/static-app-hosting.md) · 18 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [AWS S3](pages/static-app-hosting.md#aws-s3)
 - [Birta](pages/static-app-hosting.md#birta)
@@ -125,7 +120,6 @@
 - [Surge](pages/static-app-hosting.md#surge)
 - [Vercel](pages/static-app-hosting.md#vercel)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -137,12 +131,10 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/content-delivery-networks.md) · 1 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Cloudflare](pages/content-delivery-networks.md#cloudflare)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -154,14 +146,12 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/dns-hosting.md) · 3 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Linkora](pages/dns-hosting.md#linkora)
 - [LuaDNS](pages/dns-hosting.md#luadns)
 - [prod.page](pages/dns-hosting.md#prodpage)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -175,8 +165,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/database-hosting.md) · 23 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Aiven MySQL/PostgreSQL/Redis](pages/database-hosting.md#aiven)
 - [AWS DynamoDB](pages/database-hosting.md#aws-dynamodb)
@@ -202,7 +191,6 @@
 - [Supabase Postgres](pages/database-hosting.md#supabase-postgres)
 - [Ulabase](pages/database-hosting.md#ulabase)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -214,13 +202,11 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/database-management.md) · 2 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [KS DB Merge Tools](pages/database-management.md#ks-db-merge-tools)
 - [Redsmin](pages/database-management.md#redsmin)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -232,12 +218,10 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/database-modeling.md) · 1 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [ERD Lab](pages/database-modeling.md#erdlab)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -249,13 +233,11 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/data-mining.md) · 2 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Count](pages/data-mining.md#count)
 - [Metabase](pages/data-mining.md#metabase)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -267,14 +249,12 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/api-management.md) · 3 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Echolon](pages/api-management.md#echolon)
 - [Scalekit](pages/api-management.md#scalekit)
 - [Zuplo](pages/api-management.md#zuplo)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -286,13 +266,11 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/messaging-queue-services.md) · 2 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [CloudAMQP](pages/messaging-queue-services.md#cloudamqp)
 - [Google Cloud Pub/Sub](pages/messaging-queue-services.md#google-cloud-pubsub)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -304,12 +282,10 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/searching.md) · 1 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Algolia](pages/searching.md#algolia)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -321,8 +297,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/web-scraping.md) · 10 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Apify](pages/web-scraping.md#apify)
 - [Crawlbase](pages/web-scraping.md#crawlbase)
@@ -335,7 +310,6 @@
 - [SocialScrape](pages/web-scraping.md#socialscrape)
 - [PhantomJsCloud](pages/web-scraping.md#phantomjscloud)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -349,8 +323,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/code-collaboration-tools.md) · 7 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Bitbucket](pages/code-collaboration-tools.md#bitbucket)
 - [Cloud9](pages/code-collaboration-tools.md#cloud9)
@@ -360,7 +333,6 @@
 - [GitLab](pages/code-collaboration-tools.md#gitlab)
 - [Launchpad](pages/code-collaboration-tools.md#launchpad)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -372,13 +344,11 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/code-review-coverage.md) · 2 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Codecov](pages/code-review-coverage.md#codecov)
 - [Coveralls](pages/code-review-coverage.md#coveralls)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -390,8 +360,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/continuous-integration-delivery.md) · 13 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [AppVeyor](pages/continuous-integration-delivery.md#appveyor)
 - [Bitbucket Pipelines](pages/continuous-integration-delivery.md#bitbucket-pipelines)
@@ -407,7 +376,6 @@
 - [Travis CI (Org)](pages/continuous-integration-delivery.md#travis-ci-org)
 - [Visual Studio Team Services](pages/continuous-integration-delivery.md#visual-studio-team-services)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -419,15 +387,13 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/app-testing.md) · 4 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Applitools](pages/app-testing.md#applitools)
 - [LambdaTest](pages/app-testing.md#lambdatest)
 - [Sauce Labs](pages/app-testing.md#sauce-labs)
 - [TestingBot](pages/app-testing.md#testingbot)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -439,12 +405,10 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/dependency-management.md) · 1 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Dependabot](pages/dependency-management.md#dependabot)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -458,14 +422,12 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/activity-feeds.md) · 3 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [PubNub](pages/activity-feeds.md#pubnub)
 - [Pusher](pages/activity-feeds.md#pusher)
 - [Stream](pages/activity-feeds.md#stream)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -477,8 +439,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/content-as-a-service.md) · 11 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Contentful](pages/content-as-a-service.md#contentful)
 - [Dummy Image](pages/content-as-a-service.md#dummy-image)
@@ -492,7 +453,6 @@
 - [Storyblok](pages/content-as-a-service.md#storyblok)
 - [Supportivekoala](pages/content-as-a-service.md#supportivekoala)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -504,8 +464,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/emailing.md) · 12 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [AliasMail](pages/emailing.md#aliasmail)
 - [Elastic Email](pages/emailing.md#elastic-email)
@@ -520,7 +479,6 @@
 - [SparkPost](pages/emailing.md#sparkpost)
 - [TurboSMTP](pages/emailing.md#serversmtp)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -532,15 +490,13 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/file-transformation.md) · 4 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Cloudinary](pages/file-transformation.md#cloudinary)
 - [CurlShot](pages/file-transformation.md#curlshot)
 - [Filestack](pages/file-transformation.md#filestack)
 - [PDFSpark](pages/file-transformation.md#pdfspark)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -552,8 +508,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/push-notifications.md) · 5 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Azure Notification Hubs](pages/push-notifications.md#azure-notification-hubs)
 - [Batch](pages/push-notifications.md#batch)
@@ -561,7 +516,6 @@
 - [Ionic Push](pages/push-notifications.md#ionic-push)
 - [onesignal](pages/push-notifications.md#onesignal)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -573,12 +527,10 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/scheduling.md) · 1 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Cronofy](pages/scheduling.md#cronofy)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -592,14 +544,12 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/security.md) · 3 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [IPASIS](pages/security.md#ipasis)
 - [Snyk](pages/security.md#snyk)
 - [Vetto](pages/security.md#vetto)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -611,8 +561,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/user-authentication.md) · 12 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Aserto](pages/user-authentication.md#aserto)
 - [Auth0](pages/user-authentication.md#auth0)
@@ -627,7 +576,6 @@
 - [SuperTokens](pages/user-authentication.md#supertokens)
 - [Visual Studio Mobile Center](pages/user-authentication.md#visual-studio-mobile-center)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -639,13 +587,11 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/alerting-and-paging.md) · 2 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [PagerDuty](pages/alerting-and-paging.md#pagerduty)
 - [OpsGenie](pages/alerting-and-paging.md#opsgenie)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -657,8 +603,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/application-performance-monitoring.md) · 5 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Datadog](pages/application-performance-monitoring.md#datadog)
 - [Elastic APM](pages/application-performance-monitoring.md#elastic-apm)
@@ -666,7 +611,6 @@
 - [New Relic](pages/application-performance-monitoring.md#new-relic)
 - [Sentry](pages/application-performance-monitoring.md#sentry)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -678,8 +622,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/error-reporting.md) · 7 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Bugsnag](pages/error-reporting.md#bugsnag)
 - [LogBrew](pages/error-reporting.md#logbrew)
@@ -689,7 +632,6 @@
 - [Sentry](pages/error-reporting.md#sentry)
 - [Telemetry Tracker](pages/error-reporting.md#telemetry-tracker)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -701,8 +643,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/logging.md) · 10 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Application Insights](pages/logging.md#application-insights)
 - [Bugfender](pages/logging.md#bugfender)
@@ -715,7 +656,6 @@
 - [Splunk](pages/logging.md#splunk)
 - [Sumologic](pages/logging.md#sumologic)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -727,8 +667,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/monitoring.md) · 18 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [12happy](pages/monitoring.md#12happy)
 - [DMARCmetric](pages/monitoring.md#dmarcmetric)
@@ -749,7 +688,6 @@
 - [Waitcher](pages/monitoring.md#waitcher)
 - [ZoneBI](pages/monitoring.md#zonebi)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -761,8 +699,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/mobile-analytics.md) · 8 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Amazon Mobile Analytics](pages/mobile-analytics.md#amazon-mobile-analytics)
 - [Countly Analytics](pages/mobile-analytics.md#countly-analytics)
@@ -773,7 +710,6 @@
 - [Segment](pages/mobile-analytics.md#segment)
 - [Visual Studio Mobile Center](pages/mobile-analytics.md#visual-studio-mobile-center)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -785,8 +721,7 @@
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/website-audit.md) · 7 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [Checkbot](pages/website-audit.md#checkbot)
 - [CiteReady](pages/website-audit.md#citeready)
@@ -796,7 +731,6 @@
 - [Vaneform](pages/website-audit.md#vaneform)
 - [VibeShield](pages/website-audit.md#vibeshield)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
@@ -810,8 +744,7 @@ APIهای عمومی و ابزارهای کاربردی متنوع.
 
 [**مشاهده جزئیات و سهمیه‌های رایگان ←**](pages/misc.md) · 18 سرویس
 
-<details>
-<summary>نمایش فهرست سرویس‌ها</summary>
+**سرویس‌ها:**
 
 - [APIVerve](pages/misc.md#apiverve)
 - [Argonaut](pages/misc.md#argonaut)
@@ -832,7 +765,6 @@ APIهای عمومی و ابزارهای کاربردی متنوع.
 - [Svix](pages/misc.md#svix)
 - [Taskade](pages/misc.md#taskade)
 
-</details>
 
 [بازگشت به دسته‌بندی‌ها](#directory)
 
