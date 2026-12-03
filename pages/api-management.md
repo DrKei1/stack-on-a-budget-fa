@@ -4,41 +4,33 @@
 
 # مدیریت API
 
-<!-- TOC depthFrom:2 -->
-
-- [Echolon](#echolon)
-- [Scalekit](#scalekit)
-- [Zuplo](#zuplo)
-
-<!-- /TOC -->
-
 ## Echolon
 
 [قیمت‌گذاری](https://echolon.app/pricing)
 
-- **پلن رایگان**: 100% free for personal use, optional commercial version; 100% open source
-- **مزایا**: A free open source Postman alternative to build and test your APIs.
-- **محدودیت‌ها**: Commercial usage is paid
-- **نیاز به کارت بانکی**: No
+- **پلن رایگان:** کاملاً رایگان برای استفاده شخصی و کاملاً متن‌باز؛ نسخه تجاری اختیاری.
+- **مزایا:** جایگزین متن‌باز Postman برای ساخت و آزمایش API.
+- **محدودیت‌ها:** استفاده تجاری پولی است.
+- **نیاز به کارت بانکی:** خیر.
 
 ## Scalekit
 
 [قیمت‌گذاری](https://www.scalekit.com/pricing)
 
-- **پلن رایگان**: 10,000 tool calls and 10,000 trigger events per month, 500 requests per minute, unlimited connected accounts, all 1,100+ connectors and 55,000+ tools
-- **مزایا**: MCP gateway for AI agents: one endpoint gives an agent tools across Gmail, Slack, Salesforce, GitHub and other apps, each call runs with the end user's own connected account, virtual MCP servers limit which tools each agent can see, and every tool call is logged
-- **محدودیت‌ها**: community and email support only; custom connectors, the API proxy and 90-day tool-call logs are on paid plans
-- **پس از عبور از سهمیه رایگان**: upgrade to the Growth plan ($99/month) for more tool calls and trigger events
-- **نیاز به کارت بانکی**: No
+- **پلن رایگان:** ۱۰ هزار فراخوانی ابزار و ۱۰ هزار رویداد محرک در ماه، ۵۰۰ درخواست در دقیقه، حساب‌های متصل نامحدود، بیش از ۱۱۰۰ اتصال‌دهنده و ۵۵ هزار ابزار.
+- **مزایا:** درگاه MCP برای عامل‌های هوش مصنوعی؛ دسترسی به ابزارهای Gmail، Slack، Salesforce، GitHub و دیگر برنامه‌ها از یک نقطه اتصال. هر فراخوانی با حساب متصل خود کاربر انجام و ثبت می‌شود. سرورهای مجازی MCP دسترسی هر عامل به ابزارها را محدود می‌کنند.
+- **محدودیت‌ها:** فقط پشتیبانی انجمن و ایمیل؛ اتصال‌دهنده سفارشی، پراکسی API و تاریخچه ۹۰ روزه فراخوانی‌ها در پلن پولی.
+- **پس از عبور از سهمیه:** ارتقا به Growth با هزینه ماهانه ۹۹ دلار.
+- **نیاز به کارت بانکی:** خیر.
 
 ## Zuplo
 
 [قیمت‌گذاری](https://zuplo.com/pricing)
 
-- **پلن رایگان**: 100K requests/month, 1GB egress/month, unlimited environment, developer portal
-- **مزایا**: Fast way to build an API and manage it through github, developer portal autogenerates documentation for the API, API performance is fast
-- **محدودیت‌ها**: Free tier adds small Zuplo logo to developer portals
-- **پس از عبور از سهمیه رایگان**: service continues to work and a sale representative contacts the user
-- **نیاز به کارت بانکی**: No
+- **پلن رایگان:** ۱۰۰ هزار درخواست و یک گیگابایت ترافیک خروجی در ماه، محیط‌های نامحدود و پرتال توسعه‌دهندگان.
+- **مزایا:** ساخت سریع API و مدیریت از طریق GitHub، تولید خودکار مستندات در پرتال و عملکرد سریع.
+- **محدودیت‌ها:** نمایش لوگوی کوچک Zuplo در پرتال.
+- **پس از عبور از سهمیه:** سرویس ادامه می‌یابد و نماینده فروش با کاربر تماس می‌گیرد.
+- **نیاز به کارت بانکی:** خیر.
 
 </div>

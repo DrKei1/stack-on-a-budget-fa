@@ -4,18 +4,12 @@
 
 # جست‌وجو
 
-<!-- TOC depthFrom:2 -->
-
-- [Algolia](#algolia)
-
-<!-- /TOC -->
-
 ## Algolia
 
 [قیمت‌گذاری](https://www.algolia.com/pricing)
 
-- *Free tier:* 10,000 records (schemaless object), 100,000 operations (CRUD)/month
-- *Pros:* Integration with lots of services, lots of redundant backups, CDN, unlimited collaboration, easy to use analytics dashboard
-- *Limitations:* a "powered by Algolia" notice next to the search results when using the free tier, records are limited to 10KB, each sorting strategy (e.g. by name, by age, by size...) count as a record
+- **پلن رایگان:** ۱۰ هزار رکورد بدون ساختار ثابت و ۱۰۰ هزار عملیات ایجاد، خواندن، به‌روزرسانی و حذف در ماه.
+- **مزایا:** اتصال به سرویس‌های متعدد، نسخه‌های پشتیبان افزونه، CDN، همکاری نامحدود و داشبورد تحلیل ساده.
+- **محدودیت‌ها:** نمایش عبارت «قدرت‌گرفته از Algolia» کنار نتایج؛ حداکثر حجم هر رکورد ۱۰ کیلوبایت و محاسبه هر روش مرتب‌سازی (نام، سن، اندازه و غیره) به‌عنوان یک رکورد.
 
 </div>

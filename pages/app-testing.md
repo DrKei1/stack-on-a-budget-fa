@@ -4,43 +4,33 @@
 
 # آزمایش برنامه
 
-<!-- TOC depthFrom:2 -->
-
-- [Applitools](#applitools)
-- [LambdaTest](#lambdatest)
-- [Sauce Labs](#sauce-labs)
-- [TestingBot](#testingbot)
-
-<!-- /TOC -->
-
 ## Applitools
 
 [قیمت‌گذاری](https://applitools.com/pricing)
 
-* **پلن رایگان**: Free for open source. A free tier for a single user is also available with 25 visual validations/week, 1 concurrent run and 1 week data retention.
-* **مزایا**: smart visual validation for web, native mobile and desktop apps. Integrates with almost all automation solutions (like Selenium and Karma) and remote runners (Sauce Labs, Browser Stack).
-* **محدودیت‌ها**: Free tier for open source projects must be requested
+- **پلن رایگان:** رایگان برای پروژه‌های متن‌باز؛ پلن تک‌کاربره با ۲۵ بررسی بصری در هفته، یک اجرای هم‌زمان و نگهداری داده برای یک هفته.
+- **مزایا:** بررسی هوشمند ظاهر برنامه‌های وب، موبایل بومی و دسکتاپ؛ سازگار با Selenium، Karma، Sauce Labs و BrowserStack.
+- **محدودیت‌ها:** پلن متن‌باز نیازمند ثبت درخواست است.
 
 ## LambdaTest
 
 [قیمت‌گذاری](https://www.lambdatest.com/pricing)
 
-* **پلن رایگان**: Capped services quota per month
-* **مزایا**: Testing on latest mobile and desktop browsers on cloud with screenshots and responsiveness across 44 devices.
+- **پلن رایگان:** سهمیه ماهانه محدود.
+- **مزایا:** آزمایش مرورگرهای جدید موبایل و دسکتاپ در فضای ابری، ثبت تصویر و بررسی واکنش‌گرایی در ۴۴ دستگاه.
 
 ## Sauce Labs
 
-[قیمت‌گذاری](https://saucelabs.com/pricing)
-[Open source license](https://opensource.saucelabs.com/) (bottom of page)
+[قیمت‌گذاری](https://saucelabs.com/pricing) · [مجوز متن‌باز](https://opensource.saucelabs.com/) (پایین صفحه)
 
-* **پلن رایگان**: free for open source, unlimited automated testing, unlimited manual testing, 5 concurrent VMs, 2 subaccounts
-* **مزایا**: web tests on hundreds of platform/OS/browser combinations, integrates well with test runners like Karma and Selenium
+- **پلن رایگان:** برای پروژه‌های متن‌باز، تست دستی و خودکار نامحدود، ۵ ماشین مجازی هم‌زمان و ۲ حساب فرعی.
+- **مزایا:** تست وب در صدها ترکیب سیستم‌عامل و مرورگر؛ سازگار با Karma و Selenium.
 
 ## TestingBot
 
 [قیمت‌گذاری](https://testingbot.com/pricing)
 
-* **پلن رایگان**: free for open source, unlimited automated testing, unlimited manual testing, 5 concurrent VMs
-* **مزایا**: Test on +2600 browsers/devices with Selenium, Cypress, Appium, Puppeteer and Playwright.
+- **پلن رایگان:** برای پروژه‌های متن‌باز، تست دستی و خودکار نامحدود و ۵ ماشین مجازی هم‌زمان.
+- **مزایا:** تست روی بیش از ۲۶۰۰ مرورگر و دستگاه با Selenium، Cypress، Appium، Puppeteer و Playwright.
 
 </div>

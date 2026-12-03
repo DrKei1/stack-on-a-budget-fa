@@ -4,18 +4,12 @@
 
 # مدیریت وابستگی‌ها
 
-<!-- TOC depthFrom:2 -->
-
-- [Dependabot](#dependabot)
-
-<!-- /TOC -->
-
 ## Dependabot
 
 [قیمت‌گذاری](https://dependabot.com/)
 
-* **پلن رایگان**: Unlimited private repos for personal GitHub accounts
-* **مزایا**: Automatically creates dependency update PRs with links to changelogs etc.
-* **پس از عبور از سهمیه رایگان**: Paid subscription needed for private repos hosted on a GitHub organisation account
+- **پلن رایگان:** مخازن خصوصی نامحدود برای حساب‌های شخصی GitHub.
+- **مزایا:** ایجاد خودکار درخواست ادغام برای به‌روزرسانی وابستگی‌ها همراه با لینک تاریخچه تغییرات.
+- **پس از عبور از سهمیه:** مخازن خصوصی حساب سازمانی GitHub نیازمند اشتراک پولی هستند.
 
 </div>
