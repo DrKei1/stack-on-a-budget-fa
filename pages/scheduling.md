@@ -1,4 +1,8 @@
-# Scheduling & Booking
+<div dir="rtl">
+
+[بازگشت به فهرست](../README.md#directory)
+
+# زمان‌بندی و رزرو
 
 <!-- TOC depthFrom:2 -->
 
@@ -8,7 +12,9 @@
 
 ## Cronofy
 
-[Pricing page](https://www.cronofy.com/api-pricing)
+[قیمت‌گذاری](https://www.cronofy.com/api-pricing)
 
-* *Free tier*: Unlimited scheduling links
-* *Pros*: Scheduling & Booking API for business
+* **پلن رایگان**: Unlimited scheduling links
+* **مزایا**: Scheduling & Booking API for business
+
+</div>

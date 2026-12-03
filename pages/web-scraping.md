@@ -1,4 +1,8 @@
-# Web Scraping
+<div dir="rtl">
+
+[بازگشت به فهرست](../README.md#directory)
+
+# استخراج داده از وب
 
 <!-- TOC depthFrom:2 -->
 
@@ -19,96 +23,98 @@
 ## Apify
 
 [Apify Home Page](https://www.apify.com/)
-* *Free tier*: 5,000 Free Page Crawls Per Month
-* *Pros*: Handles proxies, provides simple interface and url classification to make scraping easier
-* *Limitations*: Rate limited to 1 crawler at a time, data retention of 7 days.
+* **پلن رایگان**: 5,000 Free Page Crawls Per Month
+* **مزایا**: Handles proxies, provides simple interface and url classification to make scraping easier
+* **محدودیت‌ها**: Rate limited to 1 crawler at a time, data retention of 7 days.
 
 ## Crawlbase
 
 [CrawlBase Home Page](https://crawlbase.com)
 
-* *Free tier*: 1,000 Free API Calls
-* *Pros*: Bypass blocks, captchas and allows to scrape javascript pages with a simple API without managing proxies. Supports all websites.
-* *Limitations*: Rate limited to 20 requests per second, may be increased upon request.
+* **پلن رایگان**: 1,000 Free API Calls
+* **مزایا**: Bypass blocks, captchas and allows to scrape javascript pages with a simple API without managing proxies. Supports all websites.
+* **محدودیت‌ها**: Rate limited to 20 requests per second, may be increased upon request.
 
 ## Hermesforge
 
 [Hermesforge Home Page](https://hermesforge.dev)
 
-* *Free tier*: 50 req/day with free API key; anonymous use without key at 10 req/day
-* *Pros*: Capture any URL as PNG, JPEG, WebP, or PDF; full-page, element selector, dark mode, custom viewports; async queue with webhook delivery; HTML-to-image rendering; no signup required for basic use
-* *Limitations*: Rate limited on free tier; higher daily limits via one-time 30-day keys
-* *Credit card required*: No
+* **پلن رایگان**: 50 req/day with free API key; anonymous use without key at 10 req/day
+* **مزایا**: Capture any URL as PNG, JPEG, WebP, or PDF; full-page, element selector, dark mode, custom viewports; async queue with webhook delivery; HTML-to-image rendering; no signup required for basic use
+* **محدودیت‌ها**: Rate limited on free tier; higher daily limits via one-time 30-day keys
+* **نیاز به کارت بانکی**: No
 
 ## LurkAPI
 
 [LurkAPI pricing](https://lurkapi.com/pricing)
 
-* *Free tier*: 100 credits on signup, then once a UTC day a balance under 25 is topped back up to 25. Most endpoints cost 1 credit.
-* *Pros*: One GET request returns JSON from public pages on 16 platforms: TikTok, Instagram, YouTube, Reddit, X, LinkedIn and others, the Meta, Google, TikTok and LinkedIn ad libraries, and any web page as HTML, markdown or text. OpenAPI 3.1 spec and an MCP server. Invalid requests, rate-limited calls and 5xx errors aren't charged.
-* *Limitations*: 50 requests per 10 seconds per account. Web page scraping costs 1 to 24 credits depending on what it takes to get past the site's bot checks.
-* *Exceeding the free tier*: API returns 402 until the next daily top-up or a purchased credit pack.
-* *Credit card required*: No
+* **پلن رایگان**: 100 credits on signup, then once a UTC day a balance under 25 is topped back up to 25. Most endpoints cost 1 credit.
+* **مزایا**: One GET request returns JSON from public pages on 16 platforms: TikTok, Instagram, YouTube, Reddit, X, LinkedIn and others, the Meta, Google, TikTok and LinkedIn ad libraries, and any web page as HTML, markdown or text. OpenAPI 3.1 spec and an MCP server. Invalid requests, rate-limited calls and 5xx errors aren't charged.
+* **محدودیت‌ها**: 50 requests per 10 seconds per account. Web page scraping costs 1 to 24 credits depending on what it takes to get past the site's bot checks.
+* **پس از عبور از سهمیه رایگان**: API returns 402 until the next daily top-up or a purchased credit pack.
+* **نیاز به کارت بانکی**: No
 
 ## PageShot
 
 [Home page](https://pageshot.site)
 
-* *Free tier*: Free screenshot and web page capture API with no authentication required
-* *Pros*: Capture full-page screenshots, specific viewport sizes, and page content via a simple API call; no API key or signup needed
-* *Limitations*: Rate limited on the free tier
-* *Credit card required*: No
+* **پلن رایگان**: Free screenshot and web page capture API with no authentication required
+* **مزایا**: Capture full-page screenshots, specific viewport sizes, and page content via a simple API call; no API key or signup needed
+* **محدودیت‌ها**: Rate limited on the free tier
+* **نیاز به کارت بانکی**: No
 
 ## Scraper API
 
 [Scraper API Home Page](https://www.scraperapi.com/)
 
-* *Free tier*: 1,000 Free API Calls Per Month
-* *Pros*: Handles proxies, browsers, and CAPTCHAs for you, so you can scrape any web page with a simple API call.
-* *Limitations*: Rate limited to 5 requests per second, may be increased upon request.
+* **پلن رایگان**: 1,000 Free API Calls Per Month
+* **مزایا**: Handles proxies, browsers, and CAPTCHAs for you, so you can scrape any web page with a simple API call.
+* **محدودیت‌ها**: Rate limited to 5 requests per second, may be increased upon request.
 
 ## SearchApi
 
 [SearchApi Home Page](https://www.searchapi.io/)
 
-- *Free tier*: 100 successful API calls per month.
-- *Pros*: Supports precise location geo-targeting, uses only premium US-based proxies, Structures Google results into JSON in real-time (~2 seconds).
-- *Limitations*: Rate limited to 20% monthly plan searches per 1 hour.
+- **پلن رایگان**: 100 successful API calls per month.
+- **مزایا**: Supports precise location geo-targeting, uses only premium US-based proxies, Structures Google results into JSON in real-time (~2 seconds).
+- **محدودیت‌ها**: Rate limited to 20% monthly plan searches per 1 hour.
 
 ## PhantomJsCloud
 
 [PhantomJsCloud Home Page](https://PhantomJsCloud.com/)
 
-* *Free tier*: About 500 pages/day ($0.05/day in credit)
-* *Pros*: Browser Automation, PDF Generation, Screenshots, Full request/response details in JSON.  Scales to hundreds of parallel requests.
-* *Limitations*: Free tier blocked from using the Builtin Anonymous Proxy system.
+* **پلن رایگان**: About 500 pages/day ($0.05/day in credit)
+* **مزایا**: Browser Automation, PDF Generation, Screenshots, Full request/response details in JSON.  Scales to hundreds of parallel requests.
+* **محدودیت‌ها**: Free tier blocked from using the Builtin Anonymous Proxy system.
 
 ## SocialCrawl
 
 [SocialCrawl pricing](https://www.socialcrawl.dev/pricing)
 
-* *Free tier*: 100 credits on signup; credits never expire. Standard endpoints cost 1 credit. Cache hits and failed requests are not charged.
-* *Pros*: One GET /v1 API and one JSON schema across 50+ social and commerce platforms. OpenAPI spec published at /v1/openapi.json.
-* *Limitations*: Free allotment is one-time, not monthly. Advanced/premium endpoints cost 5 or 10 credits; /v1/search/everywhere costs 20. 50 concurrent requests per key.
-* *Exceeding the free tier*: API returns 402 until more credits are purchased.
-* *Credit card required*: No
+* **پلن رایگان**: 100 credits on signup; credits never expire. Standard endpoints cost 1 credit. Cache hits and failed requests are not charged.
+* **مزایا**: One GET /v1 API and one JSON schema across 50+ social and commerce platforms. OpenAPI spec published at /v1/openapi.json.
+* **محدودیت‌ها**: Free allotment is one-time, not monthly. Advanced/premium endpoints cost 5 or 10 credits; /v1/search/everywhere costs 20. 50 concurrent requests per key.
+* **پس از عبور از سهمیه رایگان**: API returns 402 until more credits are purchased.
+* **نیاز به کارت بانکی**: No
 
 ## Social Fetch
 
 [Social Fetch pricing](https://www.socialfetch.dev/pricing)
 
-* *Free tier*: 100 credits on signup. Many lookups cost 1 credit.
-* *Pros*: One REST API for public profiles, posts, comments, transcripts and search from TikTok, Instagram, YouTube, X, Reddit and LinkedIn, plus a hosted MCP server with OAuth. Failed lookups and rejected requests are not charged.
-* *Limitations*: Each lookup has a fixed credit price listed on its page in the API reference. A completed lookup is charged even when it finds nothing.
-* *Exceeding the free tier*: Metered requests return 402 insufficient_credits until credits are added.
-* *Credit card required*: No
+* **پلن رایگان**: 100 credits on signup. Many lookups cost 1 credit.
+* **مزایا**: One REST API for public profiles, posts, comments, transcripts and search from TikTok, Instagram, YouTube, X, Reddit and LinkedIn, plus a hosted MCP server with OAuth. Failed lookups and rejected requests are not charged.
+* **محدودیت‌ها**: Each lookup has a fixed credit price listed on its page in the API reference. A completed lookup is charged even when it finds nothing.
+* **پس از عبور از سهمیه رایگان**: Metered requests return 402 insufficient_credits until credits are added.
+* **نیاز به کارت بانکی**: No
 
 ## SocialScrape
 
 [SocialScrape pricing](https://socialscrape.dev/pricing)
 
-* *Free tier*: 100 credits on signup. A profile or a page of posts costs 1 credit. Failed requests and cached repeats are not charged.
-* *Pros*: One API key and one JSON shape for posts across 29 platforms, including TikTok, Instagram, YouTube, Facebook, LinkedIn, X and Reddit. Returns profiles, posts, comments, search results and transcripts. Monitors send new posts to a webhook. Python and JavaScript SDKs, an OpenAPI file and an MCP server.
-* *Limitations*: The free credits are one-time, not monthly. Every request needs an API key.
-* *Exceeding the free tier*: API returns 402 until more credits are purchased. Credit packs start at $13 for 1,000 credits and never expire; monthly plans start at $27 for 18,000 credits.
-* *Credit card required*: No
+* **پلن رایگان**: 100 credits on signup. A profile or a page of posts costs 1 credit. Failed requests and cached repeats are not charged.
+* **مزایا**: One API key and one JSON shape for posts across 29 platforms, including TikTok, Instagram, YouTube, Facebook, LinkedIn, X and Reddit. Returns profiles, posts, comments, search results and transcripts. Monitors send new posts to a webhook. Python and JavaScript SDKs, an OpenAPI file and an MCP server.
+* **محدودیت‌ها**: The free credits are one-time, not monthly. Every request needs an API key.
+* **پس از عبور از سهمیه رایگان**: API returns 402 until more credits are purchased. Credit packs start at $13 for 1,000 credits and never expire; monthly plans start at $27 for 18,000 credits.
+* **نیاز به کارت بانکی**: No
+
+</div>
