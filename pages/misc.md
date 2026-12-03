@@ -1,4 +1,8 @@
-# Misc
+<div dir="rtl">
+
+[بازگشت به فهرست](../README.md#directory)
+
+# سایر ابزارها
 
 <!-- TOC depthFrom:2 -->
 
@@ -44,7 +48,7 @@
 
 ## Equibles
 
-[Pricing page](https://equibles.com/pricing)
+[قیمت‌گذاری](https://equibles.com/pricing)
 
 - _Free tier_: 100 requests a day, shared between the hosted MCP server and the REST API. Covers SEC filings with full-text search, XBRL financial statements, earnings call transcripts, insider and congressional trades, 13F institutional holdings, ETF and fund holdings, and end-of-day stock prices. ChatGPT and Claude can connect over OAuth without an API key
 - _Pros_: Filing data comes from SEC filings and company releases, and answers link back to the source document. The same data is reachable over MCP for AI assistants and over plain JSON REST with an API key; CORS is enabled
@@ -72,7 +76,7 @@
 
 ## FingerprintJS Pro
 
-[Pricing page](https://fingerprintjs.com/pricing/)
+[قیمت‌گذاری](https://fingerprintjs.com/pricing/)
 
 - _Free tier_: up to 1000 unique visitors per month
 - _Pros_: identifies browser and hybrid mobile application users even when they purge data
@@ -119,7 +123,7 @@
 
 ## IndieAPIs
 
-[Pricing page](https://indieapis.com/pricing)
+[قیمت‌گذاری](https://indieapis.com/pricing)
 
 - _Free tier_: A free allowance per API, for example 500 football-data requests per month at 10 requests per minute. Exact allowances vary by endpoint, and some API trials are one-time.
 - _Pros_: A single key for subscribed REST APIs and a browser playground to try requests against their documentation.
@@ -155,7 +159,7 @@
 
 ## ostr.io
 
-[Pricing page](https://ostr.io/info/pricing)
+[قیمت‌گذاری](https://ostr.io/info/pricing)
 
 - _Free tier_: up to 240 prerenders, 400 monitoring checks, 800 web-analytics requests, 400 web-CRON requests
 - _Pros_: simple and easy to use, "one click" setup for Monitoring and Domains Protection, Prerendering supports ES6 (ECMAScript 2015)
@@ -164,7 +168,7 @@
 
 ## PinnFeed
 
-[Pricing page](https://pinnfeed.io/pricing?utm_source=stack-on-a-budget&utm_medium=referral&utm_campaign=directory-202612)
+[قیمت‌گذاری](https://pinnfeed.io/pricing?utm_source=stack-on-a-budget&utm_medium=referral&utm_campaign=directory-202612)
 
 - _Free tier_: Pinnacle sports odds REST API with a 30-second delay, 2 sports of your choice, main markets, 1 request/s and 1,000 requests/day
 - _Pros_: JSON REST with public docs and an OpenAPI 3.1 spec, prematch and live events, the same key works with its hosted MCP server for Claude, Cursor or ChatGPT, useful for odds-based side projects, models and bots
@@ -183,7 +187,7 @@
 
 ## Svix
 
-[Pricing page](https://www.svix.com/pricing/)
+[قیمت‌گذاری](https://www.svix.com/pricing/)
 
 - _Free tier_: 50,000 webhook messages/month, 7 day data retention, unlimited environments
 - _Pros_: super easy to ship a reliable, scalable webhook service with automatic retries, HMAC signatures, etc.
@@ -198,3 +202,5 @@
 - _Pros_: Simple and real-time task management
 - _Limitations_: No limits
 - _Exceeding the free tier_: need to pay, will included unlimited workspaces, file uploads, and more advanced features
+
+</div>
