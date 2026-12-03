@@ -1,42 +1,54 @@
-All contributions are welcome!
+<div dir="rtl">
 
-- Submit them through pull requests (not accepting issues).
-- Try to contribute one service at a time to allow easy review and merging.
-- Search for existing issues and pull requests to avoid duplicates.
-- Do not forget to update the table of content.
-- Order services alphabetically.
-- Follow the following template when submitting a new service.
+# 🤝 راهنمای مشارکت
 
-# Template
+از همه مشارکت‌ها استقبال می‌کنیم!
 
-### [Service name]
+- تغییرات را از طریق Pull Request ارسال کنید، نه Issue.
+- برای آسان‌تر شدن بررسی و ادغام، در هر درخواست ترجیحاً یک سرویس معرفی کنید.
+- پیش از ارسال، درخواست‌ها و مسائل موجود را بررسی کنید تا موارد تکراری ثبت نشوند.
+- فهرست مطالب را به‌روز کنید.
+- سرویس‌ها را بر اساس ترتیب الفبایی نام انگلیسی مرتب کنید.
+- از الگوی زیر برای معرفی سرویس جدید استفاده کنید.
 
-[Link to relevant page (product description/pricing)](#)
+## الگوی معرفی سرویس
 
-- *Free tier*: should reflect what is offered in the free tier, not the limitations. Also, try to avoid copying marketing description of the service especially if it is very specific or fancy, like "2 awesome Super.io boxes", if it means "2 build agents"
-- *Pros*: basic review, interesting features, anything non obvious... avoid copying the service description.
-- *Limitations*: specific limitations important to know (exceeding the free tier is not a limitation!), like an instance sleeping for 30 minutes every day. 
-- *Exceeding the free tier*: what happens when exceeding the free tier: API returns an error, a payment method needs to be added, an email is sent.
-- *Credit card required*: this is optional. You can answer "yes" or "no", or provide more information if it's relevant.
+</div>
 
-**Example**:
-  
-    ### AWS Cool product
-    
-    [Pricing page](#)
-    
-    - *Free tier*: 100MB storage per project, 1GB bandwidth/month, 2 build agents
-    - *Pros*: nice interface, automated notifications pushed to GitHub, reactive support
-    - *Limitations*: limited to 5 projects, no SSL for the free tier, automated deployment limited to provider X
-    - *Exceeding the free tier*: service continues to work and a sale representative contacts the user
-    - *Credit card required*: No
+```markdown
+## Service name
 
-# Services selection
+[صفحه قیمت‌گذاری](#)
 
-The purpose of this project is to list services with free tiers that can be used in production for application hosting. The free tier should be usable for small projects without cost. Services that are too limited in functionalities, that are limited in time, or only offers one-off credits, shouldn't be listed.
+- **پلن رایگان:** امکانات و سهمیه‌های رایگان
+- **مزایا:** ویژگی‌های کاربردی و متمایز
+- **محدودیت‌ها:** محدودیت‌های مهم پلن
+- **پس از عبور از سهمیه رایگان:** رفتار سرویس
+- **نیاز به کارت بانکی:** بله یا خیر (اختیاری)
+```
 
-The list is not limited to hosting providers. It can include any service that can be useful for production applications, like databases, email services, monitoring tools, data APIs (e.g. currency or geocoding), etc. 
+<div dir="rtl">
 
-However, the list should not include services that are not actively used in production applications, like development tools, code editors, design tools, etc. 
+اطلاعات پلن رایگان را دقیق و بدون عبارت‌های تبلیغاتی بنویسید. محدودیت‌های ذاتی سرویس (مانند توقف روزانه نمونه برای ۳۰ دقیقه) را از پیامد عبور از سهمیه جدا کنید.
 
-Personal or hobby projects shouldn't be listed either. We aim to list services that will be around for a some time. 
+### نمونه
+
+**AWS Cool product** (مثال فرضی)
+
+- **پلن رایگان:** ۱۰۰ مگابایت فضای ذخیره‌سازی برای هر پروژه، ۱ گیگابایت پهنای باند ماهانه، ۲ عامل ساخت
+- **مزایا:** رابط مناسب، اعلان خودکار در GitHub، پشتیبانی پاسخ‌گو
+- **محدودیت‌ها:** حداکثر ۵ پروژه، بدون SSL، استقرار خودکار محدود به ارائه‌دهنده X
+- **پس از عبور از سهمیه رایگان:** سرویس ادامه می‌یابد و نماینده فروش با کاربر تماس می‌گیرد.
+- **نیاز به کارت بانکی:** خیر
+
+## معیار انتخاب سرویس‌ها
+
+هدف پروژه معرفی سرویس‌هایی با پلن رایگان قابل استفاده برای برنامه‌های عملیاتی کوچک است. سرویس‌هایی با امکانات بیش از حد محدود، دوره آزمایشی موقت یا اعتبار یک‌باره مناسب نیستند.
+
+فهرست فقط به میزبانی محدود نیست؛ پایگاه داده، ایمیل، پایش و API داده‌ها مانند نرخ ارز و مکان‌یابی نیز پذیرفته می‌شوند.
+
+ابزارهایی که مستقیماً در برنامه عملیاتی استفاده نمی‌شوند، مانند ویرایشگر کد و ابزار طراحی، و همچنین پروژه‌های شخصی و تفننی نباید اضافه شوند. هدف معرفی سرویس‌های پایدار است.
+
+[بازگشت به صفحه اصلی](README.md)
+
+</div>
